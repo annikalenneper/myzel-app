@@ -6,7 +6,7 @@ Arbeitsanleitung für den Agenten: [CLAUDE.md](CLAUDE.md).
 
 ## Lokal starten
 
-Voraussetzung: Node.js 22 oder neuer.
+Voraussetzung: Node.js 22 oder neuer (https://nodejs.org).
 
 ```bash
 npm install
